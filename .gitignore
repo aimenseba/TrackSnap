@@ -1,0 +1,5 @@
+TrackSnap.app/
+install.log
+*.p12
+*.pem
+.DS_Store
