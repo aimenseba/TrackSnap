@@ -1,10 +1,19 @@
 # TrackSnap
 
-**Free, open-source trackpad gestures for window management on macOS.**
+**Free, open-source trackpad gestures for window management on macOS. A free alternative to [Swish](https://highlyopinionated.co/).**
 
-Snap, maximize, minimize, close and full-screen windows with two-finger swipes and pinches, right on the title bar or on an app's Dock icon. No keyboard shortcuts to remember, no subscription.
+Snap, maximize, minimize, close and full-screen windows with two-finger swipes and pinches, right on the title bar or on an app's Dock icon. No keyboard shortcuts to remember, no subscription, no price tag.
+
+<p align="center">
+  <img src="docs/demo.gif" alt="Animated illustration of TrackSnap's gestures: two-finger swipes on a window's title bar snap it to halves, quarters and full screen, and a swipe up on a Dock icon brings the app back maximized" width="820">
+  <br><sub>Illustration of the gestures</sub>
+</p>
 
 TrackSnap is a single Swift file (~600 lines) that lives in your menu bar.
+
+### Why TrackSnap?
+
+If you like Swish's idea of controlling windows with trackpad gestures but don't want to pay for it, TrackSnap covers the gestures people use most (halves, quarters, maximize, restore, minimize, close, full screen, and Dock-icon gestures) for free, with code you can read and change.
 
 ## Gestures
 
@@ -116,4 +125,4 @@ Issues and pull requests are welcome. The whole app is in [`Sources/main.swift`]
 
 [MIT](LICENSE) © 2026 Aimen
 
-*TrackSnap is an independent project, inspired by paid gesture window managers such as Swish. It is not affiliated with or endorsed by them.*
+*TrackSnap is an independent project inspired by [Swish](https://highlyopinionated.co/), a paid gesture window manager. It is not affiliated with or endorsed by Swish or its developer. If you want the full feature set (30 gestures, grid snapping, Magic Mouse support, multi-monitor moves), Swish is worth a look.*
